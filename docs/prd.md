@@ -107,17 +107,17 @@ Dark days per customer  (primary, decrease)
 └── Guardrails
     ├── Fees as a share of revenue: at most +0.3 pts
     ├── Revenue after fees per customer: no significant drop
-    ├── Deliberate-lapse rate (gaming): see below
+    ├── Lit top-ups per customer (gaming signal): see below
     └── Customer care contacts about top-up amounts
 ```
 
-**Deliberate-lapse rate.** The main risk is customers letting their light go off on purpose to buy one cheap day. Measured as the share of customers who had **no dark days in the 28 days before launch** but then make a rescue top-up on their **first dark day**, compared with control. In the simulation, D's benefit halves if 50% of habit-prone customers do this, and disappears at about 75%.
+**Gaming signal.** The main risk is customers letting their light go off on purpose to buy one cheap day. The rescue top-up changes nothing while the light is on, so top-ups made while lit should hold steady; customers who game it skip them. **Lit top-ups per customer, treatment vs control,** is therefore the gaming guardrail (thresholds in the [launch plan](launch_plan.md)). In the simulation, D's benefit halves if 50% of habit-prone customers do this, and disappears at about 75%.
 
 ## 8. Risks and mitigations
 
 | Risk | Likelihood | Mitigation |
 |---|---|---|
-| Customers game the rule by lapsing on purpose | Medium | Measure the deliberate-lapse rate from week 1; R8 (one rescue per dark spell) as the fallback; kill criterion in the launch plan |
+| Customers game the rule by lapsing on purpose | Medium | Track lit top-ups per customer from week 1; R8 (one rescue per dark spell) as the fallback; kill criterion in the launch plan |
 | Fees rise more than modelled | Low | The guardrail is a hard stop in the experiment; the simulation stays inside it across the habit range tested |
 | Customers or agents confused by two minimums | Medium | One-line SMS copy; the app and USSD show only the valid options; a customer-care script; an agent briefing before launch |
 | Paybill rejections increase care contacts | Low | Rejection SMS states the minimum; care contacts are a monitored guardrail |
@@ -136,7 +136,7 @@ Dark days per customer  (primary, decrease)
 
 ## 10. Open questions
 
-1. Should R8 (one rescue per dark spell) ship from day one, or only if the deliberate-lapse rate is high? *Proposal: off at first, so the experiment measures gaming cleanly; on as the fallback.*
+1. Should R8 (one rescue per dark spell) ship from day one, or only if lit top-ups fall (the gaming signal)? *Proposal: off at first, so the experiment measures gaming cleanly; on as the fallback if lit top-ups fall.*
 2. Should a rescue day cost the same as a normal day? A small premium would offset the fixed fee but works against affordability. *Out of scope for v1; revisit with the results.*
 3. Does the benefit last beyond 28 days, or do customers learn to rely on 1-day top-ups? *The experiment runs long enough to see weeks 3–4 separately.*
 

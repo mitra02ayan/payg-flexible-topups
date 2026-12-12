@@ -1,0 +1,64 @@
+{
+  "alpha": 0.05,
+  "power_target": 0.8,
+  "whole_market": {
+    "sd": 7.720653062275401,
+    "rho": 0.8344283371918833,
+    "customers": 25778,
+    "expected_effect": -0.1454340910854217,
+    "sd_cuped": 4.25497896781628,
+    "customers_needed": 26874,
+    "mde": 0.1484932255401772,
+    "power": 0.7834521587349706
+  },
+  "ever_dark_stratum": {
+    "sd": 9.14071442275644,
+    "rho": 0.7459777476426469,
+    "customers": 10206,
+    "expected_effect": -0.35445494131933286,
+    "sd_cuped": 6.087449538832997,
+    "customers_needed": 9261,
+    "mde": 0.3376303081779595,
+    "power": 0.8367599629679233,
+    "share_of_customers": 0.39591900069826985,
+    "share_of_dark_days": 0.9140731408335603
+  },
+  "fee_guardrail": {
+    "se_pts": 0.022620396395789635,
+    "ci_half_width_pts": 0.04433597693574768,
+    "expected_pts": 0.24087816782197569,
+    "expected_upper_bound_pts": 0.2852141447577234,
+    "prob_guardrail_cleared": 0.7433318104093052
+  },
+  "gaming_signal": {
+    "metric": "lit top-ups per customer",
+    "control_mean": 2.3241523779967412,
+    "by_gaming_level": {
+      "0.0": {
+        "relative_change": 0.009997997062358207,
+        "z_in_a_50_50_test": 0.9209376662443185,
+        "dark_days_effect": -0.1454340910854217
+      },
+      "0.1": {
+        "relative_change": 0.0012184537321405504,
+        "z_in_a_50_50_test": 0.11241672646407998,
+        "dark_days_effect": -0.12227480797579293
+      },
+      "0.2": {
+        "relative_change": -0.007227266657764667,
+        "z_in_a_50_50_test": -0.6681058982504994,
+        "dark_days_effect": -0.10117154162464104
+      },
+      "0.3": {
+        "relative_change": -0.015556149018560481,
+        "z_in_a_50_50_test": -1.4413249705026052,
+        "dark_days_effect": -0.08290014741252172
+      },
+      "0.5": {
+        "relative_change": -0.0331152356789958,
+        "z_in_a_50_50_test": -3.078086798561229,
+        "dark_days_effect": -0.04092637132438437
+      }
+    }
+  }
+}
