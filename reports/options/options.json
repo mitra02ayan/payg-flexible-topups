@@ -1,0 +1,407 @@
+{
+  "guardrail_fee_pts": 0.3,
+  "status_quo": {
+    "customers": 25778,
+    "dark_days_per_customer": 4.5904259446039255,
+    "topups_per_customer": 3.0988827682519977,
+    "small_topups_lit_per_customer": 0.0,
+    "small_topups_dark_per_customer": 0.0,
+    "revenue_per_customer": 2193.590658701218,
+    "fees_per_customer": 83.91356195205213,
+    "fees_per_revenue": 0.03825397487867481,
+    "net_revenue_per_customer": 2109.677096749166
+  },
+  "options": {
+    "A": {
+      "name": "Status quo (3-day minimum)",
+      "policy": null,
+      "metrics": {
+        "customers": 25778,
+        "dark_days_per_customer": 4.5904259446039255,
+        "topups_per_customer": 3.0988827682519977,
+        "small_topups_lit_per_customer": 0.0,
+        "small_topups_dark_per_customer": 0.0,
+        "revenue_per_customer": 2193.590658701218,
+        "fees_per_customer": 83.91356195205213,
+        "fees_per_revenue": 0.03825397487867481,
+        "net_revenue_per_customer": 2109.677096749166
+      },
+      "effect": {
+        "dark_days": 0.0,
+        "topups": 0.0,
+        "revenue": 0.0,
+        "fees": 0.0,
+        "fee_pts": 0.0,
+        "net_revenue": 0.0,
+        "share_of_B_benefit": -0.0,
+        "share_of_B_extra_fees": 0.0,
+        "meets_fee_guardrail": true
+      },
+      "by_segment": {
+        "Lit all month": {
+          "dark_days": 0.0,
+          "topups": 0.0,
+          "revenue": 0.0,
+          "fees": 0.0,
+          "fee_pts": 0.0,
+          "net_revenue": 0.0
+        },
+        "Dark 1-7 days": {
+          "dark_days": 0.0,
+          "topups": 0.0,
+          "revenue": 0.0,
+          "fees": 0.0,
+          "fee_pts": 0.0,
+          "net_revenue": 0.0
+        },
+        "Dark 8-27 days": {
+          "dark_days": 0.0,
+          "topups": 0.0,
+          "revenue": 0.0,
+          "fees": 0.0,
+          "fee_pts": 0.0,
+          "net_revenue": 0.0
+        },
+        "Dark all month": {
+          "dark_days": 0.0,
+          "topups": 0.0,
+          "revenue": 0.0,
+          "fees": 0.0,
+          "fee_pts": 0.0,
+          "net_revenue": 0.0
+        }
+      }
+    },
+    "B": {
+      "name": "1-day minimum (tested in EXP-02)",
+      "policy": {
+        "min_lit": 1,
+        "min_dark": 1
+      },
+      "metrics": {
+        "customers": 25778,
+        "dark_days_per_customer": 4.38959577934673,
+        "topups_per_customer": 3.6021413608503376,
+        "small_topups_lit_per_customer": 0.3667856311583521,
+        "small_topups_dark_per_customer": 0.3484754441772054,
+        "revenue_per_customer": 2151.1942353945224,
+        "fees_per_customer": 93.55476957095198,
+        "fees_per_revenue": 0.043489689602015096,
+        "net_revenue_per_customer": 2057.6394658235704
+      },
+      "effect": {
+        "dark_days": -0.20083016525719533,
+        "topups": 0.5032585925983399,
+        "revenue": -42.39642330669585,
+        "fees": 9.641207618899841,
+        "fee_pts": 0.5235714723340286,
+        "net_revenue": -52.03763092559575,
+        "share_of_B_benefit": 1.0,
+        "share_of_B_extra_fees": 1.0,
+        "meets_fee_guardrail": false
+      },
+      "by_segment": {
+        "Lit all month": {
+          "dark_days": -0.0007854431208272894,
+          "topups": 0.15807042806650085,
+          "revenue": -87.49476371252786,
+          "fees": 2.286460924204718,
+          "fee_pts": 0.17932075600478742,
+          "net_revenue": -89.78122463673253
+        },
+        "Dark 1-7 days": {
+          "dark_days": -0.10865671641791064,
+          "topups": 0.7337313432835821,
+          "revenue": -6.904477611940365,
+          "fees": 14.605582089552215,
+          "fee_pts": 0.9916284486182557,
+          "net_revenue": -21.510059701492537
+        },
+        "Dark 8-27 days": {
+          "dark_days": -0.8441879637262986,
+          "topups": 1.2959604286892001,
+          "revenue": 49.908285243198634,
+          "fees": 26.41829142621601,
+          "fee_pts": 2.594877817530901,
+          "net_revenue": 23.489993816982746
+        },
+        "Dark all month": {
+          "dark_days": -0.8394863563402879,
+          "topups": 0.9357945425361156,
+          "revenue": 58.41091492776883,
+          "fees": 19.3,
+          "fee_pts": 4.376281104439451,
+          "net_revenue": 39.110914927768846
+        }
+      }
+    },
+    "C": {
+      "name": "2-day minimum",
+      "policy": {
+        "min_lit": 2,
+        "min_dark": 2
+      },
+      "metrics": {
+        "customers": 25778,
+        "dark_days_per_customer": 4.388625960121034,
+        "topups_per_customer": 3.455271937310885,
+        "small_topups_lit_per_customer": 0.32112654201256885,
+        "small_topups_dark_per_customer": 0.25835984172550236,
+        "revenue_per_customer": 2152.696485375126,
+        "fees_per_customer": 90.63240359996895,
+        "fees_per_revenue": 0.04210180311795114,
+        "net_revenue_per_customer": 2062.064081775157
+      },
+      "effect": {
+        "dark_days": -0.20179998448289194,
+        "topups": 0.3563891690588874,
+        "revenue": -40.89417332609219,
+        "fees": 6.718841647916818,
+        "fee_pts": 0.38478282392763324,
+        "net_revenue": -47.613014974009275,
+        "share_of_B_benefit": 1.0048290515742722,
+        "share_of_B_extra_fees": 0.6968879743597416,
+        "meets_fee_guardrail": false
+      },
+      "by_segment": {
+        "Lit all month": {
+          "dark_days": -0.010996203691582607,
+          "topups": 0.1254745385521665,
+          "revenue": -84.32680979185761,
+          "fees": 1.6662226731247358,
+          "fee_pts": 0.15373488084805265,
+          "net_revenue": -85.9930324649822
+        },
+        "Dark 1-7 days": {
+          "dark_days": -0.16278606965174092,
+          "topups": 0.5524378109452739,
+          "revenue": -3.562189054726332,
+          "fees": 11.013134328358205,
+          "fee_pts": 0.7400912156610685,
+          "net_revenue": -14.575323383084424
+        },
+        "Dark 8-27 days": {
+          "dark_days": -0.7873042044517717,
+          "topups": 0.8577906018136852,
+          "revenue": 46.058326463314074,
+          "fees": 17.616395300906838,
+          "fee_pts": 1.6309970666378821,
+          "net_revenue": 28.441931162407286
+        },
+        "Dark all month": {
+          "dark_days": -0.6356340288924542,
+          "topups": 0.5329052969502408,
+          "revenue": 45.90690208667735,
+          "fees": 11.117174959871587,
+          "fee_pts": 2.3033217243835877,
+          "net_revenue": 34.789727126805786
+        }
+      }
+    },
+    "D": {
+      "name": "Rescue top-up (1 day only when dark)",
+      "policy": {
+        "min_lit": 3,
+        "min_dark": 1
+      },
+      "metrics": {
+        "customers": 25778,
+        "dark_days_per_customer": 4.444991853518504,
+        "topups_per_customer": 3.374699356040034,
+        "small_topups_lit_per_customer": 0.0,
+        "small_topups_dark_per_customer": 0.35933741950500425,
+        "revenue_per_customer": 2201.171541624641,
+        "fees_per_customer": 89.5057025370471,
+        "fees_per_revenue": 0.040662756556894566,
+        "net_revenue_per_customer": 2111.665839087594
+      },
+      "effect": {
+        "dark_days": -0.1454340910854217,
+        "topups": 0.2758165877880363,
+        "revenue": 7.580882923422905,
+        "fees": 5.592140584994965,
+        "fee_pts": 0.24087816782197569,
+        "net_revenue": 1.9887423384279828,
+        "share_of_B_benefit": 0.724164574077654,
+        "share_of_B_extra_fees": 0.5800249103683429,
+        "meets_fee_guardrail": true
+      },
+      "by_segment": {
+        "Lit all month": {
+          "dark_days": -0.005629009032595889,
+          "topups": 0.041039403063228175,
+          "revenue": -0.6499541824846347,
+          "fees": 0.8142885194397138,
+          "fee_pts": 0.028529895560504975,
+          "net_revenue": -1.4642427019243769
+        },
+        "Dark 1-7 days": {
+          "dark_days": -0.04159203980099502,
+          "topups": 0.325174129353234,
+          "revenue": -2.3034825870647637,
+          "fees": 6.4804477611940285,
+          "fee_pts": 0.4358835428894578,
+          "net_revenue": -8.783930348258536
+        },
+        "Dark 8-27 days": {
+          "dark_days": -0.6193322341302547,
+          "topups": 0.8940643033800493,
+          "revenue": 38.35222588623242,
+          "fees": 18.264808326463317,
+          "fee_pts": 1.7854736986359172,
+          "net_revenue": 20.087417559769165
+        },
+        "Dark all month": {
+          "dark_days": -0.7207062600321024,
+          "topups": 0.8202247191011236,
+          "revenue": 49.5024077046549,
+          "fees": 16.899518459069018,
+          "fee_pts": 3.9798169065575637,
+          "net_revenue": 32.602889245585885
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "habit_scale": {
+      "B": {
+        "0.5": {
+          "dark_days": -0.36395375901931803,
+          "topups": 0.41318178291566454,
+          "revenue": -4.633796260377039,
+          "fees": 8.217297695709519,
+          "fee_pts": 0.38349585437176537,
+          "net_revenue": -12.851093956086515
+        },
+        "1.0": {
+          "dark_days": -0.20083016525719533,
+          "topups": 0.5032585925983399,
+          "revenue": -42.39642330669585,
+          "fees": 9.641207618899841,
+          "fee_pts": 0.5235714723340286,
+          "net_revenue": -52.03763092559575
+        },
+        "1.5": {
+          "dark_days": -0.032353169369229384,
+          "topups": 0.6024129102335327,
+          "revenue": -83.22639460004666,
+          "fees": 11.215994258670193,
+          "fee_pts": 0.6823340838305978,
+          "net_revenue": -94.4423888587171
+        }
+      },
+      "C": {
+        "0.5": {
+          "dark_days": -0.29866552874544183,
+          "topups": 0.27857087438901385,
+          "revenue": -8.151136628132463,
+          "fees": 5.4899061214989615,
+          "fee_pts": 0.2654715190563012,
+          "net_revenue": -13.641042749631652
+        },
+        "1.0": {
+          "dark_days": -0.20179998448289194,
+          "topups": 0.3563891690588874,
+          "revenue": -40.89417332609219,
+          "fees": 6.718841647916818,
+          "fee_pts": 0.38478282392763324,
+          "net_revenue": -47.613014974009275
+        },
+        "1.5": {
+          "dark_days": -0.10532236791062122,
+          "topups": 0.44274187291488865,
+          "revenue": -75.04073240747948,
+          "fees": 8.10443013422298,
+          "fee_pts": 0.518044738545112,
+          "net_revenue": -83.14516254170235
+        }
+      },
+      "D": {
+        "0.5": {
+          "dark_days": -0.2607649934052292,
+          "topups": 0.24466599425867042,
+          "revenue": 16.047792691442282,
+          "fees": 5.053797812087822,
+          "fee_pts": 0.20093359394668803,
+          "net_revenue": 10.993994879354432
+        },
+        "1.0": {
+          "dark_days": -0.1454340910854217,
+          "topups": 0.2758165877880363,
+          "revenue": 7.580882923422905,
+          "fees": 5.592140584994965,
+          "fee_pts": 0.24087816782197569,
+          "net_revenue": 1.9887423384279828
+        },
+        "1.5": {
+          "dark_days": -0.032430754907284864,
+          "topups": 0.3123981689813018,
+          "revenue": -1.0159826208396225,
+          "fees": 6.237803553417663,
+          "fee_pts": 0.28626933420088163,
+          "net_revenue": -7.2537861742571295
+        }
+      }
+    },
+    "wait_for_dark": {
+      "0.0": {
+        "dark_days": -0.1454340910854217,
+        "topups": 0.2758165877880363,
+        "revenue": 7.580882923422905,
+        "fees": 5.592140584994965,
+        "fee_pts": 0.24087816782197569,
+        "net_revenue": 1.9887423384279828
+      },
+      "0.1": {
+        "dark_days": -0.12227480797579293,
+        "topups": 0.26720459306385314,
+        "revenue": 0.29230351462456383,
+        "fees": 5.347014896423303,
+        "fee_pts": 0.24321411930418868,
+        "net_revenue": -5.05471138179837
+      },
+      "0.2": {
+        "dark_days": -0.10117154162464104,
+        "topups": 0.25921328264411514,
+        "revenue": -6.38005275816613,
+        "fees": 5.120465125300655,
+        "fee_pts": 0.24526799059312182,
+        "net_revenue": -11.500517883466728
+      },
+      "0.3": {
+        "dark_days": -0.08290014741252172,
+        "topups": 0.25021336022965324,
+        "revenue": -14.038909147334834,
+        "fees": 4.863878113119725,
+        "fee_pts": 0.24779967679461404,
+        "net_revenue": -18.902787260454716
+      },
+      "0.5": {
+        "dark_days": -0.04092637132438437,
+        "topups": 0.23306695631934238,
+        "revenue": -27.972301962914116,
+        "fees": 4.381616106757704,
+        "fee_pts": 0.25173723829884087,
+        "net_revenue": -32.35391806967209
+      },
+      "0.75": {
+        "dark_days": 0.016952440065172603,
+        "topups": 0.2129723019629144,
+        "revenue": -46.21770501978426,
+        "fees": 3.7972689890604414,
+        "fee_pts": 0.2591669000159579,
+        "net_revenue": -50.014974008845
+      },
+      "1.0": {
+        "dark_days": 0.07079680347583217,
+        "topups": 0.19202420668787346,
+        "revenue": -63.63895569865781,
+        "fees": 3.204094576770899,
+        "fee_pts": 0.2647260771886942,
+        "net_revenue": -66.84305027542905
+      }
+    },
+    "wait_share_halving_D_benefit": 0.5,
+    "wait_share_erasing_D_benefit": 0.75
+  }
+}

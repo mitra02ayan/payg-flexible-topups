@@ -3,7 +3,7 @@
 set -euo pipefail
 
 REPO="https://github.com/mitra02ayan/payg-experimentation-platform.git"
-REF="${COMPANION_REF:-9ab2e601502bc947ee816f14a609ede47b719a5d}"
+REF="${COMPANION_REF:-92a9d46675a4f6d6c556837e03a011c82db65d3f}"
 DIR="vendor/payg-experimentation-platform"
 
 if [ ! -d "$DIR/.git" ]; then
