@@ -1,0 +1,156 @@
+{
+  "segments": [
+    {
+      "segment": "Lit all month",
+      "customers": 15572,
+      "share_of_customers": 0.6040809993017302,
+      "share_of_dark_days": 0.08592685916643966,
+      "dark_days": {
+        "control": 0.6432577109355085,
+        "effect": 0.012709154195218897,
+        "ci_low": -0.0608170650469116,
+        "ci_high": 0.0862353734373494
+      },
+      "topups": {
+        "control": 3.225082844761662,
+        "effect": 0.18353739857253437,
+        "ci_low": 0.11654360057563526,
+        "ci_high": 0.25053119656943346
+      },
+      "fees": {
+        "control": 93.33889242926331,
+        "effect": 3.2385279693905886,
+        "ci_low": 0.8967417556285802,
+        "ci_high": 5.580314183152597
+      },
+      "revenue": {
+        "control": 2883.723553403008,
+        "effect": -43.22200020601076,
+        "ci_low": -166.49783068036365,
+        "ci_high": 80.05383026834213
+      },
+      "extra_fees_total": 50430.35753935025,
+      "share_of_extra_fees": 0.1953624011018833,
+      "share_of_dark_days_saved": -0.0491870596756236
+    },
+    {
+      "segment": "Dark 1-7 days",
+      "customers": 4789,
+      "share_of_customers": 0.185778570874389,
+      "share_of_dark_days": 0.1834649959139199,
+      "dark_days": {
+        "control": 4.525829483410332,
+        "effect": -0.1130387857359132,
+        "ci_low": -0.42461781467691057,
+        "ci_high": 0.19854024320508418
+      },
+      "topups": {
+        "control": 3.420411591768165,
+        "effect": 0.7481930593946258,
+        "ci_low": 0.654147869700836,
+        "ci_high": 0.8422382490884155
+      },
+      "fees": {
+        "control": 83.23815623687526,
+        "effect": 14.981673497344005,
+        "ci_low": 12.932365686079006,
+        "ci_high": 17.030981308609004
+      },
+      "revenue": {
+        "control": 1482.992440151197,
+        "effect": 1.7812309451485362,
+        "ci_low": -57.22505355393014,
+        "ci_high": 60.78751544422721
+      },
+      "extra_fees_total": 71747.23437878044,
+      "share_of_extra_fees": 0.2779419513280478,
+      "share_of_dark_days_saved": 0.13454331955074839
+    },
+    {
+      "segment": "Dark 8-27 days",
+      "customers": 4791,
+      "share_of_customers": 0.1858561564124447,
+      "share_of_dark_days": 0.6072596022882049,
+      "dark_days": {
+        "control": 14.824605153782212,
+        "effect": -0.6355066212874529,
+        "ci_low": -1.0863881555286787,
+        "ci_high": -0.18462508704622704
+      },
+      "topups": {
+        "control": 2.6201163757273482,
+        "effect": 1.2645796410441403,
+        "ci_low": 1.158489671490724,
+        "ci_high": 1.3706696105975567
+      },
+      "fees": {
+        "control": 60.702618453865334,
+        "effect": 25.76081970127094,
+        "ci_low": 23.373452829473955,
+        "ci_high": 28.148186573067925
+      },
+      "revenue": {
+        "control": 830.0290939318371,
+        "effect": 46.922688038812794,
+        "ci_low": 1.2456615567238956,
+        "ci_high": 92.5997145209017
+      },
+      "extra_fees_total": 123420.08718878907,
+      "share_of_extra_fees": 0.4781176607481232,
+      "share_of_dark_days_saved": 0.7567214918295982
+    },
+    {
+      "segment": "Dark all month",
+      "customers": 626,
+      "share_of_customers": 0.02428427341143611,
+      "share_of_dark_days": 0.12334854263143558,
+      "dark_days": {
+        "control": 24.15,
+        "effect": -1.0150306748466242,
+        "ci_low": -1.7790521235183032,
+        "ci_high": -0.25100922617494514
+      },
+      "topups": {
+        "control": 0.97,
+        "effect": 0.9502453987730062,
+        "ci_low": 0.7263666213985694,
+        "ci_high": 1.1741241761474428
+      },
+      "fees": {
+        "control": 21.922666666666668,
+        "effect": 20.031627811860947,
+        "ci_low": 15.023086740893701,
+        "ci_high": 25.04016888282819
+      },
+      "revenue": {
+        "control": 252.26666666666668,
+        "effect": 102.67198364008178,
+        "ci_low": 31.500877708143463,
+        "ci_high": 173.8430895720201
+      },
+      "extra_fees_total": 12539.799010224953,
+      "share_of_extra_fees": 0.0485779868219457,
+      "share_of_dark_days_saved": 0.1579222482952769
+    }
+  ],
+  "topup_mix": {
+    "control": {
+      "dark_small": 0.0,
+      "dark_normal": 0.7752261656228253,
+      "lit_small": 0.0,
+      "lit_normal": 2.3209618804608367,
+      "fees_per_customer": 83.75120235057605
+    },
+    "treatment": {
+      "dark_small": 0.34729466718567537,
+      "dark_normal": 0.6611911249513429,
+      "lit_small": 0.36706889840404827,
+      "lit_normal": 2.226158038147139,
+      "fees_per_customer": 93.62108991825612
+    },
+    "net_extra_topups_light_off": 0.23325962651419296,
+    "net_extra_topups_light_on": 0.2722650560903506,
+    "share_extra_topups_light_on": 0.5385791544096279,
+    "fixed_fee_per_topup": 20.0
+  }
+}
