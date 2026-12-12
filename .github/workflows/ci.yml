@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 3 * * 1"   # weekly rebuild from scratch (Mondays 03:40 UTC) to catch dependency drift
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  case-study:
+    name: Lint, rebuild data and documents, test
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Build the warehouse from the pinned companion project
+        run: make data
+
+      - name: Regenerate every analysis, chart, generated doc and the deck
+        run: make all
+
+      - name: Generated write-ups match what is committed
+        run: git diff --exit-code docs/discovery.md docs/options.md
+
+      - name: All tests (every number in the PRD, plans and deck is checked)
+        env:
+          REQUIRE_DATA: "1"
+        run: pytest
+
+      - name: Publish results to the job summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          r = pathlib.Path("reports")
+          o = r / "options" / "options.json"
+          if o.exists():
+              o = json.loads(o.read_text())
+              print("### Options (simulated, vs status quo)\n")
+              print("| option | dark days | fees (pts) | revenue after fees | fee guardrail |\n|---|---|---|---|---|")
+              for k, v in o["options"].items():
+                  if k == "A":
+                      continue
+                  e = v["effect"]
+                  print(f"| {k} {v['name']} | {e['dark_days']:+.3f} | {e['fee_pts']:+.2f} | {e['net_revenue']:+.1f} | "
+                        f"{'inside' if e['meets_fee_guardrail'] else 'breached'} |")
+          s = r / "sizing" / "sizing.json"
+          if s.exists():
+              s = json.loads(s.read_text())
+              print("\n### Experiment power\n")
+              for k in ["ever_dark_stratum", "whole_market"]:
+                  b = s[k]
+                  print(f"- {k.replace('_', ' ')}: {b['customers']:,} customers, power {b['power']:.0%}")
+          PY
+
+      - name: Upload deck and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: case-study
+          path: |
+            deck/flexible_topups_v2.pdf
+            reports/
