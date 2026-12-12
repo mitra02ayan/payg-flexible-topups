@@ -1,4 +1,4 @@
-.PHONY: install data discovery options sizing lint test
+.PHONY: install data discovery options sizing deck all lint test
 
 install:      ## Install dependencies
 	pip install -r requirements.txt
@@ -14,6 +14,11 @@ options:      ## Size options A-D by replaying the simulator, plus sensitivity c
 
 sizing:       ## Experiment power, fee-guardrail precision and the gaming signal (~10s)
 	python -m analysis.sizing
+
+deck:         ## Build the summary deck (deck/flexible_topups_v2.pdf)
+	python -m deck.build_deck
+
+all: discovery options sizing deck   ## Every analysis and document, from the warehouse
 
 lint:         ## Static checks
 	ruff check .
