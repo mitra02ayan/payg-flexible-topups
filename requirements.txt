@@ -1,0 +1,20 @@
+# Data and analysis
+duckdb>=1.1
+pandas>=2.2
+numpy>=2.0
+pyarrow>=16
+pyyaml>=6
+scipy>=1.13
+matplotlib>=3.9
+
+# Deck
+reportlab>=4.2
+pypdf>=5.0
+
+# Quality
+pytest>=8
+ruff>=0.6
+
+# Companion warehouse (built by `make data`)
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
